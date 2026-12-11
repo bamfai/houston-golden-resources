@@ -5,7 +5,7 @@ description: The ban list I give every coding agent so the apps and pages it bui
 
 # The No AI Slop Skill
 
-By Houston Golden. https://sites.bamf.so/24fd2cf0-c416-4583-9853-04da9f0fd436/resources/no-ai-slop-skill
+By Houston Golden. https://houston.bamf.ai/resources/no-ai-slop-skill
 
 ## Never
 

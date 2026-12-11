@@ -5,7 +5,7 @@ description: The loop I hand my coding agents when I say continue until done: sh
 
 # The Goal-to-Done Agent Loop
 
-By Houston Golden. https://sites.bamf.so/24fd2cf0-c416-4583-9853-04da9f0fd436/resources/goal-to-done-agent-loop
+By Houston Golden. https://houston.bamf.ai/resources/goal-to-done-agent-loop
 
 ## The loop
 

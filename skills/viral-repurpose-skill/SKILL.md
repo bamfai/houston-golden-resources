@@ -5,7 +5,7 @@ description: Find what's working in your niche, score it, and turn the proven ho
 
 # The Viral Repurpose Skill
 
-By Houston Golden. https://sites.bamf.so/24fd2cf0-c416-4583-9853-04da9f0fd436/resources/viral-repurpose-skill
+By Houston Golden. https://houston.bamf.ai/resources/viral-repurpose-skill
 
 ## Rules the agent follows
 

@@ -5,7 +5,7 @@ description: A design review your agent runs on any busy screen: find the one jo
 
 # The Minimal Surface Design Review
 
-By Houston Golden. https://sites.bamf.so/24fd2cf0-c416-4583-9853-04da9f0fd436/resources/minimal-surface-design-review
+By Houston Golden. https://houston.bamf.ai/resources/minimal-surface-design-review
 
 ## Rules the agent follows
 

@@ -5,7 +5,7 @@ description: Stop designing infographics from a blank page. Pick one proven top-
 
 # The Reference-Matched Infographic Skill
 
-By Houston Golden. https://sites.bamf.so/24fd2cf0-c416-4583-9853-04da9f0fd436/resources/reference-matched-infographic-skill
+By Houston Golden. https://houston.bamf.ai/resources/reference-matched-infographic-skill
 
 ## Rules the agent follows
 

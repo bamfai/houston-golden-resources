@@ -5,7 +5,7 @@ description: The rules my agents follow before they write a single LinkedIn post
 
 # The LinkedIn Post Writer Skill
 
-By Houston Golden. https://sites.bamf.so/24fd2cf0-c416-4583-9853-04da9f0fd436/resources/linkedin-post-writer-skill
+By Houston Golden. https://houston.bamf.ai/resources/linkedin-post-writer-skill
 
 ## Rules the agent follows
 
